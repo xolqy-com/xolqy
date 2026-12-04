@@ -30,7 +30,7 @@ outcomes:
   - Clients review a gallery from a link, with no login, on any device.
   - Uploads and downloads go straight to and from object storage at the edge, so a large shoot does not pass through a server.
   - Galleries expire automatically after 30 days, which keeps storage and privacy exposure bounded by design.
-  - Free up to 2 GB per photographer, possible because storage has no egress charges and there is no fleet of servers to pay for.
+  - Free up to 3 GB per photographer, possible because storage has no egress charges and there is no fleet of servers to pay for.
 relatedServices:
   - websites-and-applications
   - performance-and-delivery
@@ -48,7 +48,7 @@ The gallery link is the whole client experience. The static shell comes from the
 
 ## Design decisions
 
-Galleries expire after 30 days. That keeps storage bounded and means a client's photos are not sitting online indefinitely. The free tier (2 GB) is a pricing decision made possible by the cost structure of R2 and Workers, not a loss leader subsidised by servers.
+Galleries expire after 30 days. That keeps storage bounded and means a client's photos are not sitting online indefinitely. The free tier (3 GB) is a pricing decision made possible by the cost structure of R2 and Workers, not a loss leader subsidised by servers.
 
 ## What this demonstrates
 
