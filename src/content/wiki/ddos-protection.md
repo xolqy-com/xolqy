@@ -14,3 +14,7 @@ updatedAt: 2026-10-06
 ## The one condition
 
 Protection only applies to traffic that goes through Cloudflare. If your origin server's IP address is public and known, attackers can bypass the edge. Lock the origin down to Cloudflare's IP ranges or, better, put it behind a Cloudflare Tunnel so it has no public address at all.
+
+## Where this is used
+
+This term belongs to the [security and Zero Trust](/services/security-and-zero-trust/) and [Cloudflare migration](/services/cloudflare-migration/) work. The service pages carry the deliverables, the process and the questions clients ask.

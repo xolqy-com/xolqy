@@ -14,3 +14,7 @@ updatedAt: 2026-10-06
 ## How we deploy it
 
 Managed rules go live in log mode first, for a week, so that a legitimate form or API call is not blocked on day one. Custom rules cover the application's own patterns: admin paths restricted by country or by Access, upload endpoints with size limits, known-bad user agents. Every rule has a comment saying why it exists, because six months later nobody remembers.
+
+## Where this is used
+
+This term belongs to the [security and Zero Trust](/services/security-and-zero-trust/) and [managed Cloudflare](/services/managed-cloudflare/) work. The service pages carry the deliverables, the process and the questions clients ask.

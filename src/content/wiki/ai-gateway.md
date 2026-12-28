@@ -14,3 +14,7 @@ updatedAt: 2026-10-06
 ## How it works
 
 You create a gateway, point your SDK or Workers AI binding at it, and every request is logged with tokens, cost and latency. Caching returns identical answers to identical prompts without paying twice; rate limits protect your budget from a runaway loop; fallbacks route to another model when one fails. An authenticated gateway rejects requests without a token, and provider keys can be stored in the gateway instead of in every application.
+
+## Where this is used
+
+This term belongs to the [AI and automation](/services/ai-and-automation/) and [managed Cloudflare](/services/managed-cloudflare/) work. The service pages carry the deliverables, the process and the questions clients ask.

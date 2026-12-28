@@ -385,6 +385,8 @@ The packaged review is the [Cloudflare Audit](/shop/#cloudflare-audit). [What an
 
 Validate the live limits, the retention table and the pricing meters before you commit a production design. The pages below are what this article relied on.
 
+If you want this done rather than only understood, the matching work is [Websites and applications](/services/websites-and-applications/), [Cloudflare migration](/services/cloudflare-migration/), [AI and automation](/services/ai-and-automation/), [security and Zero Trust](/services/security-and-zero-trust/) and [managed Cloudflare](/services/managed-cloudflare/).
+
 ## References
 
 <ol class="refs">

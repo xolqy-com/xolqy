@@ -14,3 +14,7 @@ updatedAt: 2026-10-06
 ## How it works on Cloudflare
 
 Content is split into passages and embedded into Vectorize. At question time the question is embedded, the nearest passages are retrieved and filtered by a score floor, the passages are fetched from D1 or KV, and a chat model is asked to answer only from them, through AI Gateway. The solution finder on the Labs page is this pattern end to end, including the honest fallback when nothing relevant is found.
+
+## Where this is used
+
+This term belongs to the [AI and automation](/services/ai-and-automation/) work. The service pages carry the deliverables, the process and the questions clients ask.

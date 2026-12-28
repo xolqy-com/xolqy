@@ -5,6 +5,8 @@ order: 7
 eyebrow: Service 07
 headline: Web design & development by Xolqy
 summary: Fast, reliable, secure websites, from $1,200, shipped worldwide. Hosting for the agreed site is included, on Cloudflare, in an account you own. On delivery, the agreed pages score 100 for performance in Lighthouse, as reported by PageSpeed Insights, or Xolqy fixes them at no cost.
+seoTitle: Web design and development from $1,200
+seoDescription: "Web design and development for small and medium businesses, from $1,200. Fast, reliable, secure websites, shipped worldwide, hosted on Cloudflare in an account you own."
 outcome: A fast, reliable, secure website, shipped worldwide, from $1,200, hosted on Cloudflare in an account you own.
 problems:
   - The site is slow, and the last proposal never named the score it would hit or who fixes it if it misses.

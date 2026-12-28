@@ -3,8 +3,10 @@ title: Managed Cloudflare
 shortTitle: Managed
 order: 6
 eyebrow: Service 06
-headline: A named engineer for everything you run on Cloudflare.
+headline: Managed Cloudflare, with a named engineer for everything you run.
 summary: Monitoring, configuration reviews, troubleshooting, maintenance and ongoing engineering on a monthly basis, for teams that want Cloudflare run well without hiring for it.
+seoTitle: Managed Cloudflare for small and medium businesses
+seoDescription: "Managed Cloudflare for teams that want the estate run well without hiring for it: monitoring, configuration reviews, troubleshooting and ongoing engineering, with the account remaining yours."
 outcome: Someone accountable for your Cloudflare estate every month, with alerts that reach a person, reviews that catch drift, and engineering hours for the next improvement.
 problems:
   - Cloudflare was set up by someone who left, and nobody is sure what the rules do.

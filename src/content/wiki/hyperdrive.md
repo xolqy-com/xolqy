@@ -15,3 +15,7 @@ updatedAt: 2026-10-06
 ## Where it fits
 
 Hyperdrive is the usual answer when a migration to Cloudflare must happen in stages: the site moves to Workers first, the database stays, and the data move is decided later with real numbers. A private database can be reached through a Cloudflare Tunnel instead of a public endpoint.
+
+## Where this is used
+
+This term belongs to the [Cloudflare migration](/services/cloudflare-migration/) and [Websites and applications](/services/websites-and-applications/) work. The service pages carry the deliverables, the process and the questions clients ask.

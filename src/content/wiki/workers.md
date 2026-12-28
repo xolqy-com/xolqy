@@ -20,3 +20,7 @@ A Worker is a small program written in JavaScript or TypeScript (Python and WebA
 ## Where it fits
 
 Workers is the compute layer of everything we build: an Astro website prerendered to static assets with a few dynamic routes, an API in front of D1, a queue consumer, a workflow, an AI feature. Configuration lives in `wrangler.jsonc`, deployment is one command, and every deploy is a version you can roll back to.
+
+## Where this is used
+
+This term belongs to the [Websites and applications](/services/websites-and-applications/), [Cloudflare migration](/services/cloudflare-migration/) and [performance and delivery](/services/performance-and-delivery/) work. The service pages carry the deliverables, the process and the questions clients ask.

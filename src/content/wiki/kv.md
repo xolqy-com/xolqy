@@ -16,3 +16,7 @@ updatedAt: 2026-10-06
 ## Where it fits
 
 On this site KV holds a manifest of what the solution finder has indexed. Nothing in it is authoritative; if it vanished, a reindex would rebuild it. That is the test for KV: would you be fine regenerating it?
+
+## Where this is used
+
+This term belongs to the [performance and delivery](/services/performance-and-delivery/) and [Websites and applications](/services/websites-and-applications/) work. The service pages carry the deliverables, the process and the questions clients ask.

@@ -64,6 +64,8 @@ If you want that split designed rather than improvised, the path is [Cloudflare 
 - [Cloudflare vs Vercel and Netlify](/insights/research/cloudflare-vs-vercel-netlify/)
 - [Cloudflare vs Fastly and Akamai](/insights/research/cloudflare-vs-fastly-akamai/)
 
+If you want this done rather than only understood, the matching work is [Websites and applications](/services/websites-and-applications/) and [AI and automation](/services/ai-and-automation/).
+
 ## References
 
 <ol class="refs">

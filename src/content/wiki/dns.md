@@ -14,3 +14,7 @@ updatedAt: 2026-10-06
 ## Migration note
 
 Moving a domain to Cloudflare starts with an exact copy of the existing records, including the ones nobody remembers, such as mail, verification and SaaS CNAMEs. Lower TTLs before the move, import, verify, then switch nameservers. This site's apex keeps its existing mail host untouched while a subdomain is used for sending.
+
+## Where this is used
+
+This term belongs to the [Cloudflare migration](/services/cloudflare-migration/) and [managed Cloudflare](/services/managed-cloudflare/) work. The service pages carry the deliverables, the process and the questions clients ask.

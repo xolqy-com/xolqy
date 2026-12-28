@@ -3,8 +3,10 @@ title: Websites & Applications
 shortTitle: Websites & Apps
 order: 1
 eyebrow: Service 01
-headline: Websites and applications that start at the edge.
+headline: Fast websites and applications that start at the edge.
 summary: Astro websites, ecommerce frontends, APIs and SaaS products built on Workers with Static Assets, D1, R2 and the rest of the platform, delivered in your own Cloudflare account.
+seoTitle: Fast websites and web applications
+seoDescription: "Fast websites and web applications for small and medium businesses: Astro, Workers, D1 and R2, delivered in a Cloudflare account you own."
 outcome: A site or application that loads fast everywhere, scales without capacity planning, and costs what it uses.
 problems:
   - Your current site is slow outside its home region and every optimisation plugin makes it slower.

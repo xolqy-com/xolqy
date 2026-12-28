@@ -3,8 +3,10 @@ title: AI & Automation
 shortTitle: AI & Automation
 order: 5
 eyebrow: Service 05
-headline: AI that answers from your content and workflows that run while you sleep.
+headline: AI agents and automation for marketing, sales and operations.
 summary: Knowledge assistants, semantic search, agents and business workflows built on Workers AI, Vectorize, AI Gateway, Queues and Workflows, with limits, logging and fallbacks designed in.
+seoTitle: AI agents and automation for small business
+seoDescription: AI agents and automation for small and medium businesses. Marketing, sales and operations workflows, knowledge assistants and bounded agents, with limits, logging and fallbacks designed in.
 outcome: An assistant or automation your customers and staff can rely on, grounded in your own approved content, observable, and bounded in what it can do and cost.
 problems:
   - Support answers the same twenty questions a hundred times a week and the knowledge is in PDFs nobody searches.
@@ -98,3 +100,5 @@ A document pipeline (classify, extract, route, notify) built on Queues and Workf
 Every assistant ships with an evaluation set: real questions, expected answers, the passages that should be retrieved. Changes to prompts, models or content run against it. It is the difference between "it seemed fine in the demo" and knowing.
 
 AI sits on top of content you already store and a pipeline that can retry. Both are part of [Cloudflare OS Implementation by Xolqy](/cloudflare-os/).
+
+Practical guides for the business side of this work: [AI agents for small business](/insights/ai-agents-for-small-business/), [AI marketing automation](/insights/ai-marketing-automation-for-small-business/), [AI sales follow-up](/insights/ai-sales-follow-up-for-small-business/), [operations automation](/insights/ai-automation-for-business-operations/), and [what an AI automation agency should deliver](/insights/what-an-ai-automation-agency-should-deliver/).

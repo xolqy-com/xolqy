@@ -15,3 +15,7 @@ updatedAt: 2026-10-06
 ## Where it fits
 
 The staff area of this site is an Access application: a policy allows named emails, and the Worker verifies the `Cf-Access-Jwt-Assertion` token against the team's public keys on every request. Access for a client's admin panel is usually a one-hour job that removes a whole category of risk.
+
+## Where this is used
+
+This term belongs to the [security and Zero Trust](/services/security-and-zero-trust/) and [managed Cloudflare](/services/managed-cloudflare/) work. The service pages carry the deliverables, the process and the questions clients ask.

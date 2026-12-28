@@ -14,3 +14,7 @@ updatedAt: 2026-10-06
 ## Practical points
 
 The model decides the number of dimensions, and a vector index is created for one dimension count, so the model is chosen first. English content works well with a base-size English model; multilingual content needs a multilingual one. Cosine similarity is the usual comparison for text, and scores need a floor below which a result should be treated as "no match".
+
+## Where this is used
+
+This term belongs to the [AI and automation](/services/ai-and-automation/) work. The service pages carry the deliverables, the process and the questions clients ask.

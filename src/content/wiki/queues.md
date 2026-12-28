@@ -20,3 +20,7 @@ A producer binding exposes `send` and `sendBatch`. A consumer Worker receives ba
 ## Where it fits
 
 On this site the enquiry form writes to D1 and publishes one message; the consumer starts a workflow per message. The form stays fast and nothing is lost if email delivery is slow.
+
+## Where this is used
+
+This term belongs to the [AI and automation](/services/ai-and-automation/) and [Websites and applications](/services/websites-and-applications/) work. The service pages carry the deliverables, the process and the questions clients ask.

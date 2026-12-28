@@ -15,3 +15,7 @@ updatedAt: 2026-10-06
 ## The routine
 
 `wrangler secret put NAME` for production, a `.dev.vars` file ignored by Git for local work, an example file committed so that a new developer knows which names exist, and rotation whenever a person who knew a secret leaves the project. The security page describes how this applies to client engagements.
+
+## Where this is used
+
+This term belongs to the [security and Zero Trust](/services/security-and-zero-trust/) and [managed Cloudflare](/services/managed-cloudflare/) work. The service pages carry the deliverables, the process and the questions clients ask.

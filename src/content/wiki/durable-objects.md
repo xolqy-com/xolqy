@@ -20,3 +20,7 @@ Your Worker asks for an object by name or id and gets a stub; calls on the stub 
 ## Where it fits
 
 On this site a Durable Object holds each visitor's conversation with the solution finder: bounded turns, paced requests, deleted by an alarm after thirty minutes. The same pattern covers carts, collaborative editing and anything that needs "exactly one of these per key".
+
+## Where this is used
+
+This term belongs to the [Websites and applications](/services/websites-and-applications/) and [AI and automation](/services/ai-and-automation/) work. The service pages carry the deliverables, the process and the questions clients ask.

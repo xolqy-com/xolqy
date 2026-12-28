@@ -3,8 +3,10 @@ title: Security & Zero Trust
 shortTitle: Security
 order: 4
 eyebrow: Service 04
-headline: Protection in front of everything, access only for the right people.
+headline: Cloudflare security and Zero Trust, in front of everything you run.
 summary: WAF, DDoS protection, bot controls and rate limiting for your public services; Access, Gateway and Tunnel for the private ones. Configured for your application, reviewed against real traffic.
+seoTitle: Cloudflare security and Zero Trust
+seoDescription: "Cloudflare security and Zero Trust for public sites and private tools: WAF, DDoS protection, bot controls, rate limiting, Access, Gateway and Tunnel, configured for your application."
 outcome: Attacks absorbed at the edge, abuse stopped before it costs you, and internal tools reachable without a VPN by exactly the people who should reach them.
 problems:
   - Login and contact forms are flooded by bots and the CAPTCHA you added is losing real customers.

@@ -1,5 +1,5 @@
 ---
-import { render, type CollectionEntry } from 'astro:content';
+import { getCollection, render, type CollectionEntry } from 'astro:content';
 import Base from '@/layouts/Base.astro';
 import Faq from '@/components/ui/Faq.astro';
 import XMark from '@/components/brand/XMark.astro';
@@ -8,6 +8,7 @@ import { LABS } from '@/data/content';
 import { SITE } from '@/data/site';
 import { WEBSITE_ITEM_ID, websiteChargeCents } from '@/data/website-sale';
 import { breadcrumbJsonLd, serviceJsonLd, faqJsonLd } from '@/lib/seo';
+import { insightHref } from '@/lib/insights';
 import { serviceHref } from '@/lib/service-href';
 
 interface Props {
@@ -20,18 +21,21 @@ interface Props {
 const { service, prev, next, path } = Astro.props;
 const { Content } = await render(service);
 const labs = LABS.filter((l) => service.data.relatedLabs.includes(l.id));
+const relatedInsights = (await getCollection('insights', ({ data }) => !data.draft && data.type !== 'research' && data.relatedServices.includes(service.id)))
+  .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime())
+  .slice(0, 6);
 ---
 
 <Base
-  title={service.data.title}
-  description={service.data.summary}
+  title={service.data.seoTitle ?? service.data.title}
+  description={service.data.seoDescription ?? service.data.summary}
   path={path}
   ogImage={`/og/${service.id}.png`}
   jsonLd={[
     breadcrumbJsonLd([{ name: 'Home', href: '/' }, { name: 'Services', href: '/services/' }, { name: service.data.title, href: path }]),
     serviceJsonLd({
-      name: service.data.title,
-      description: service.data.summary,
+      name: service.data.seoTitle ?? service.data.title,
+      description: service.data.seoDescription ?? service.data.summary,
       path,
       serviceType: service.data.title,
       ...(service.id === 'web-design'
@@ -126,7 +130,7 @@ const labs = LABS.filter((l) => service.data.relatedLabs.includes(l.id));
     <div class="container">
       <div class="flow reveal">
         <p class="eyebrow">Process</p>
-        <h2 id="process-title" class="h-3xl">How a {service.data.shortTitle.toLowerCase()} engagement runs.</h2>
+        <h2 id="process-title" class="h-3xl">How this engagement runs.</h2>
       </div>
       <ol class="list-reset sv-process">
         {service.data.process.map((p, i) => (
@@ -156,11 +160,36 @@ const labs = LABS.filter((l) => service.data.relatedLabs.includes(l.id));
     <div class="container sv-split">
       <div class="flow reveal">
         <p class="eyebrow">FAQs</p>
-        <h2 id="faq-title" class="h-3xl">Questions about {service.data.shortTitle.toLowerCase()}.</h2>
+        <h2 id="faq-title" class="h-3xl">Questions about this service.</h2>
       </div>
       <Faq items={service.data.faqs} id={`faq-${service.id}`} />
     </div>
   </section>
+
+  {relatedInsights.length > 0 && (
+    <section class="section" data-theme="light" aria-labelledby="related-insights-title">
+      <div class="container">
+        <div class="between reveal">
+          <div class="flow">
+            <p class="eyebrow">Guides</p>
+            <h2 id="related-insights-title" class="h-3xl">Related articles.</h2>
+          </div>
+          <a href="/insights/" class="link">All insights <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+        <ul class="list-reset sv-labs reveal">
+          {relatedInsights.map((p) => (
+            <li>
+              <a href={insightHref(p)} class="sv-labs__link">
+                <span class="mono faint">Insight</span>
+                <span class="h-lg">{p.data.title}</span>
+                <span class="muted">{p.data.description}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
 
   {labs.length > 0 && (
     <section class="section" data-theme="light" aria-labelledby="labs-title">

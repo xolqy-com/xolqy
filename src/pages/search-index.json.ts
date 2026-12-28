@@ -17,7 +17,7 @@ const PAGES: Item[] = [
   { title: 'Work', kind: 'Page', href: '/work/', text: 'Case studies and client projects.' },
   { title: 'Our stack', kind: 'Page', href: '/stack/', text: 'How this website runs on Cloudflare.' },
   { title: 'Labs', kind: 'Page', href: '/labs/', text: 'Edge inspector, solution finder, enquiry pipeline and R2 delivery.' },
-  { title: 'Insights', kind: 'Page', href: '/insights/', text: 'Articles on running a business on Cloudflare.' },
+  { title: 'Insights', kind: 'Page', href: '/insights/', text: 'Articles on AI agents and automation for small business, and on running a business on Cloudflare.' },
   { title: 'Research', kind: 'Page', href: '/insights/research/', text: 'Long-form research. The edge cloud landscape: Cloudflare compared with hyperscalers, edge networks, app hosts and backend services.' },
   { title: 'Wiki', kind: 'Page', href: '/wiki/', text: 'Cloudflare products and terms, one at a time.' },
   { title: 'Shop', kind: 'Page', href: '/shop/', text: 'Fixed-scope packages, subscriptions and kits.' },

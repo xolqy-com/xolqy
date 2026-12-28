@@ -14,3 +14,7 @@ updatedAt: 2026-10-06
 ## Good to know
 
 Every request carries a `cf` object with the colo code, country and network details. The edge demo on the Labs page shows the PoP that served you. One request from one place proves nothing about global performance, which is why we measure from several regions before claiming anything.
+
+## Where this is used
+
+This term belongs to the [performance and delivery](/services/performance-and-delivery/) and [Websites and applications](/services/websites-and-applications/) work. The service pages carry the deliverables, the process and the questions clients ask.

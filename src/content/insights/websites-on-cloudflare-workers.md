@@ -67,3 +67,5 @@ Honesty about limits is the point of this article, so here are the ones that mat
 Our website projects follow the pattern above: Astro, prerendered pages, a Worker for the dynamic routes, D1 for records, R2 for files, Queues and Workflows for anything that should not run inside a request. The architecture stage classifies every page and every piece of data before the first line of code, and the result is documented for your team.
 
 This site is built the same way; the [stack page](/stack/) shows every piece and whether it is live. If you want to know whether your site is a fit, the [Cloudflare Audit](/contact/?interest=audit) answers that question with your own data.
+
+If you want this done rather than only understood, the matching work is [Websites and applications](/services/websites-and-applications/) and [Cloudflare migration](/services/cloudflare-migration/).
