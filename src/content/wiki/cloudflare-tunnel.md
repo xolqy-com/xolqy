@@ -14,3 +14,7 @@ updatedAt: 2026-10-06
 ## Where it fits
 
 A tunnel is the clean answer to "how do we stop attackers bypassing Cloudflare and hitting the server directly". It is also how a migration can keep a legacy origin reachable but invisible while the new site is built in front of it.
+
+## Where this is used
+
+This term belongs to the [security and Zero Trust](/services/security-and-zero-trust/) and [Cloudflare migration](/services/cloudflare-migration/) work. The service pages carry the deliverables, the process and the questions clients ask.

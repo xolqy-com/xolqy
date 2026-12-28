@@ -20,3 +20,7 @@ A workflow is a class with a `run` method made of named steps. Each step's resul
 ## Where it fits
 
 Every enquiry on this site becomes a workflow instance: load the record, mark it, notify staff with retries, optionally acknowledge, record the outcome. The timeline you can inspect on the Labs page is that workflow's history.
+
+## Where this is used
+
+This term belongs to the [AI and automation](/services/ai-and-automation/) and [Websites and applications](/services/websites-and-applications/) work. The service pages carry the deliverables, the process and the questions clients ask.

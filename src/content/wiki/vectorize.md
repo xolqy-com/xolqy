@@ -16,3 +16,7 @@ updatedAt: 2026-10-06
 ## Where it fits
 
 The solution finder on this site is a complete small example: service content split into passages, embedded with Workers AI, stored in a cosine index, queried with a score floor, and answered through AI Gateway with an honest fallback. The full guide, with limits, pricing and a worked cost example, is the Vectorize article in Insights.
+
+## Where this is used
+
+This term belongs to the [AI and automation](/services/ai-and-automation/) work. The service pages carry the deliverables, the process and the questions clients ask.

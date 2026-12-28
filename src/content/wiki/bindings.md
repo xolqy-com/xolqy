@@ -14,3 +14,7 @@ updatedAt: 2026-10-06
 ## Why it matters for security
 
 Because access goes through bindings, a Worker has no credentials to leak for the resources it uses. The permission is the binding itself, which exists only in that Worker's configuration. That is one of the reasons the security page can say that secrets stay out of code.
+
+## Where this is used
+
+This term belongs to the [Websites and applications](/services/websites-and-applications/) work. The service pages carry the deliverables, the process and the questions clients ask.

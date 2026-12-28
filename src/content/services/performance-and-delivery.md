@@ -3,8 +3,10 @@ title: Performance & Delivery
 shortTitle: Performance
 order: 3
 eyebrow: Service 03
-headline: Measured speed, not guessed speed.
+headline: Measured website performance, not guessed speed.
 summary: Caching strategy, CDN configuration, image optimisation, Core Web Vitals and application tuning, driven by field data from your real visitors and verified after every change.
+seoTitle: Website performance, CDN and Core Web Vitals
+seoDescription: "Website performance and delivery: caching, CDN configuration, image optimisation and Core Web Vitals, measured from real visitors and verified after every change."
 outcome: Pages that meet Core Web Vitals thresholds for real users on real devices, and a cache strategy that keeps them that way as the site grows.
 problems:
   - Lighthouse says 95 on a laptop; Search Console says most mobile visitors have a poor experience.

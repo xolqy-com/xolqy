@@ -16,6 +16,10 @@ const services = defineCollection({
     headline: z.string(),
     /** One or two sentences used in listings and meta descriptions. */
     summary: z.string().max(320),
+    /** Optional document title for search results. Falls back to `title`. */
+    seoTitle: z.string().optional(),
+    /** Optional meta description. Falls back to `summary`. */
+    seoDescription: z.string().max(320).optional(),
     /** The outcome a client buys. */
     outcome: z.string(),
     problems: z.array(z.string()).min(3),

@@ -27,11 +27,20 @@
 - [Home](https://xolqy.com/)
 - [About and our story](https://xolqy.com/about/#our-story)
 - [Services](https://xolqy.com/services/)
+- [AI and automation](https://xolqy.com/services/ai-and-automation/)
 - [Work (case studies)](https://xolqy.com/work/)
 - [Insights (articles)](https://xolqy.com/insights/)
 - [Wiki](https://xolqy.com/wiki/)
 - [Shop](https://xolqy.com/shop/)
 - [Contact](https://xolqy.com/contact/)
+
+## AI agents and automation
+
+- [AI agents for small business](https://xolqy.com/insights/ai-agents-for-small-business/)
+- [AI marketing automation for small business](https://xolqy.com/insights/ai-marketing-automation-for-small-business/)
+- [AI sales follow-up for small business](https://xolqy.com/insights/ai-sales-follow-up-for-small-business/)
+- [AI automation for business operations](https://xolqy.com/insights/ai-automation-for-business-operations/)
+- [What an AI automation agency should deliver](https://xolqy.com/insights/what-an-ai-automation-agency-should-deliver/)
 
 ## Origin: cookieless analytics
 

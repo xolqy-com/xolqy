@@ -5,7 +5,7 @@ publishedAt: 2026-10-09T16:00:00.000Z
 audience: business
 topics: ["Cloudflare OS", Workers, Architecture]
 readingMinutes: 7
-relatedServices: [websites-and-applications, managed-cloudflare]
+relatedServices: [websites-and-applications, cloudflare-migration, performance-and-delivery, security-and-zero-trust, ai-and-automation, managed-cloudflare]
 ---
 
 Most businesses do not have a cloud strategy. They have a website on a host, a database somewhere near it, a firewall that is really a plugin, and a renewal email that arrives once a year with a larger number on it. Cloudflare often enters that picture as a switch: turn the orange cloud on, hope the site gets faster, leave the server where it is.
@@ -53,3 +53,5 @@ That is compute, data, security, AI and delivery in one deployment, configured i
 The map is [Cloudflare OS Implementation by Xolqy](/cloudflare-os/). The delivery is the six services: a website or application, a migration, a performance pass, security and Zero Trust, AI and automation, or a named engineer each month. The sequence is always the same. Audit, Architect, Build & Migrate, Optimize & Support. Each stage leaves a document you keep even if the next stage never happens.
 
 The [labs](/labs/) let you watch an edge request, an enquiry moving through a queue and a workflow, and a finder that answers only from our own pages. If you want the outside view of a domain before any of that, the [health check](/health-check/) scores HTTPS, DNSSEC and email authentication in a few seconds. It is not an audit. The [audit article](/insights/what-a-cloudflare-audit-covers/) explains the difference.
+
+If you want this done rather than only understood, the matching work is [Websites and applications](/services/websites-and-applications/), [Cloudflare migration](/services/cloudflare-migration/), [performance and delivery](/services/performance-and-delivery/), [security and Zero Trust](/services/security-and-zero-trust/), [AI and automation](/services/ai-and-automation/) and [managed Cloudflare](/services/managed-cloudflare/).

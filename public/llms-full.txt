@@ -50,6 +50,11 @@ Xolqy is Cloudflare-first, not Cloudflare-only. Xolqy is an independent agency. 
 - Services: https://xolqy.com/services/
 - Work (case studies): https://xolqy.com/work/
 - Insights (current articles): https://xolqy.com/insights/
+- AI agents for small business: https://xolqy.com/insights/ai-agents-for-small-business/
+- AI marketing automation for small business: https://xolqy.com/insights/ai-marketing-automation-for-small-business/
+- AI sales follow-up for small business: https://xolqy.com/insights/ai-sales-follow-up-for-small-business/
+- AI automation for business operations: https://xolqy.com/insights/ai-automation-for-business-operations/
+- What an AI automation agency should deliver: https://xolqy.com/insights/what-an-ai-automation-agency-should-deliver/
 - Wiki: https://xolqy.com/wiki/
 - Shop: https://xolqy.com/shop/
 - Blog (cookieless analytics, where Xolqy began): https://xolqy.com/blog/

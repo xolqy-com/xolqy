@@ -62,6 +62,8 @@ That staged shape is also the one in [which Cloudflare products a business needs
 - [Cloudflare vs Fastly and Akamai](/insights/research/cloudflare-vs-fastly-akamai/)
 - [Cloudflare vs Supabase and Firebase](/insights/research/cloudflare-vs-supabase-firebase/)
 
+If you want this done rather than only understood, the matching work is [Cloudflare migration](/services/cloudflare-migration/), [Websites and applications](/services/websites-and-applications/) and [performance and delivery](/services/performance-and-delivery/).
+
 ## References
 
 <ol class="refs">

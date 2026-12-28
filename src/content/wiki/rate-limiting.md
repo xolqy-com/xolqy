@@ -15,3 +15,7 @@ updatedAt: 2026-10-06
 ## Where it fits
 
 The enquiry and finder endpoints on this site use the Workers binding keyed by a hash of the client address: a flood costs the attacker time and costs us nothing. A WAF rule above it would be the next step if the pattern ever changed.
+
+## Where this is used
+
+This term belongs to the [security and Zero Trust](/services/security-and-zero-trust/) and [Websites and applications](/services/websites-and-applications/) work. The service pages carry the deliverables, the process and the questions clients ask.

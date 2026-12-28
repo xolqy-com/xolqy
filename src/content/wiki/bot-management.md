@@ -15,3 +15,7 @@ updatedAt: 2026-10-06
 ## AI crawlers deserve a decision
 
 Since September 2026 Cloudflare splits AI crawlers into Search, Agent and Training categories with separate policies, and blocks some categories by default on new zones. A business that wants to be found by AI assistants needs the Agent and Search categories allowed; one that wants to keep its content out of training data can block Training alone. Either way it should be a decision, not a default.
+
+## Where this is used
+
+This term belongs to the [security and Zero Trust](/services/security-and-zero-trust/) and [managed Cloudflare](/services/managed-cloudflare/) work. The service pages carry the deliverables, the process and the questions clients ask.

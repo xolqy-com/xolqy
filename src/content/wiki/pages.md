@@ -14,3 +14,7 @@ updatedAt: 2026-10-06
 ## Pages or Workers?
 
 For a plain static site the two are nearly equivalent. The differences appear as soon as you need a binding Pages does not offer, observability, gradual rollouts, or Durable Objects, Workflows and Queues alongside the site. Moving a Pages project to Workers is usually a one-day job: the build output becomes static assets and Pages Functions become routes in the Worker.
+
+## Where this is used
+
+This term belongs to the [Cloudflare migration](/services/cloudflare-migration/) and [Websites and applications](/services/websites-and-applications/) work. The service pages carry the deliverables, the process and the questions clients ask.

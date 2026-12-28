@@ -16,3 +16,7 @@ updatedAt: 2026-10-06
 ## Where it fits
 
 On this site Workers AI produces the embeddings for the solution finder and answers questions from retrieved passages. The models are named in configuration so they can be changed without touching code. Every call goes through AI Gateway so that logs, caching and rate limits come for free.
+
+## Where this is used
+
+This term belongs to the [AI and automation](/services/ai-and-automation/) work. The service pages carry the deliverables, the process and the questions clients ask.

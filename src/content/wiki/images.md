@@ -14,3 +14,7 @@ updatedAt: 2026-10-06
 ## Where it fits
 
 Originals in R2, transformations at request time, long cache lifetimes: that is the pattern for galleries, shops and photo products. The photoproof.io case study delivers photographers' images this way without a server in the middle.
+
+## Where this is used
+
+This term belongs to the [performance and delivery](/services/performance-and-delivery/) and [Websites and applications](/services/websites-and-applications/) work. The service pages carry the deliverables, the process and the questions clients ask.

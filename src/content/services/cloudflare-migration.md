@@ -3,8 +3,10 @@ title: Cloudflare Migration
 shortTitle: Migration
 order: 2
 eyebrow: Service 02
-headline: Move to Cloudflare without losing rankings, uptime or sleep.
+headline: Cloudflare migration without losing rankings, uptime or sleep.
 summary: Architecture assessment, hosting migration, DNS and TLS setup, redirect mapping, SEO preservation and a rehearsed rollback plan, for a single site or a whole estate.
+seoTitle: Cloudflare migration for websites and applications
+seoDescription: Cloudflare migration with DNS, TLS, redirect mapping and SEO preservation. Move a site or a whole estate without losing rankings, with a rehearsed cutover and a rollback plan.
 outcome: Your sites and applications running on Cloudflare with every URL accounted for, a cutover you watched happen, and a documented way back.
 problems:
   - Hosting renewals keep rising and the provider's answer to every performance problem is a bigger plan.

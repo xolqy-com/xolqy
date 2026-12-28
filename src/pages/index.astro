@@ -11,14 +11,19 @@ import Process from '@/components/sections/Process.astro';
 import Engagements from '@/components/sections/Engagements.astro';
 import Faq from '@/components/ui/Faq.astro';
 import FinalCta from '@/components/sections/FinalCta.astro';
+import { getCollection } from 'astro:content';
 import { HOME_FAQS } from '@/data/content';
 import { SITE } from '@/data/site';
+import { insightHref } from '@/lib/insights';
 import { faqJsonLd } from '@/lib/seo';
+
+const aiArticles = (await getCollection('insights', ({ data }) => !data.draft && data.topics.includes('AI agents')))
+  .sort((a, b) => a.data.publishedAt.getTime() - b.data.publishedAt.getTime());
 ---
 
 <Base
-  title="Built for the edge"
-  description={SITE.description}
+  title="AI automation agency for small business"
+  description="Xolqy is an independent AI automation agency for small and medium businesses: AI agents for marketing, sales and operations, fast websites, and Cloudflare-first infrastructure, from backend to frontend."
   path="/"
   ogImage="/og/home.png"
   jsonLd={[faqJsonLd([...HOME_FAQS])]}
@@ -32,6 +37,31 @@ import { faqJsonLd } from '@/lib/seo';
   </section>
   <Outcomes />
   <ServicesLedger />
+
+  {aiArticles.length > 0 && (
+    <section class="section" data-theme="light" id="ai-guides" aria-labelledby="ai-guides-title">
+      <div class="container">
+        <div class="between reveal">
+          <div class="flow">
+            <p class="eyebrow">Guides</p>
+            <h2 id="ai-guides-title" class="h-3xl measure">AI agents and automation, explained for the business.</h2>
+          </div>
+          <a href="/insights/" class="link">All insights <span class="arrow" aria-hidden="true">&rarr;</span></a>
+        </div>
+        <p class="muted ai-guides__lead reveal">Practical articles on AI agents for small business, marketing and sales follow-up, operations pipelines, and what an AI automation agency should actually deliver. Each one links to the <a href="/services/ai-and-automation/">AI and automation</a> service.</p>
+        <ol class="list-reset ai-guides__list">
+          {aiArticles.map((p, i) => (
+            <li class="ai-guides__item reveal" style={`--reveal-delay:${i * 60}ms`}>
+              <a href={insightHref(p)} class="ai-guides__link">
+                <span class="h-xl">{p.data.title}</span>
+                <span class="muted">{p.data.description}</span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )}
 
   <section class="section" data-theme="light" id="work" aria-labelledby="work-title">
     <div class="container">
@@ -94,6 +124,12 @@ import { faqJsonLd } from '@/lib/seo';
   .stack-note a { color: inherit; }
   .stack-wrap { margin-top: var(--space-7); }
   .work-wrap { margin-top: var(--space-7); }
+  .ai-guides__lead { max-width: 68ch; margin-top: var(--space-5); }
+  .ai-guides__lead a { color: inherit; }
+  .ai-guides__list { margin-top: var(--space-6); display: grid; border-top: 1px solid var(--line); }
+  .ai-guides__item { border-bottom: 1px solid var(--line); }
+  .ai-guides__link { display: grid; gap: var(--space-2); padding-block: var(--space-5); text-decoration: none; }
+  .ai-guides__link:hover .h-xl { color: var(--signal); }
   .faq-grid { display: grid; gap: var(--space-7); align-items: start; }
   .faq-grid > .flow { max-width: 28ch; }
   @media (min-width: 60em) {

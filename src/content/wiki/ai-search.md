@@ -15,3 +15,7 @@ updatedAt: 2026-10-06
 ## Where it fits
 
 For many businesses this is the fastest route to "ask a question about our documents" on Cloudflare: upload or point it at a bucket, connect it to a page, done. We reach for Vectorize when the retrieval logic is part of the product and for AI Search when it is a feature that should just work.
+
+## Where this is used
+
+This term belongs to the [AI and automation](/services/ai-and-automation/) work. The service pages carry the deliverables, the process and the questions clients ask.

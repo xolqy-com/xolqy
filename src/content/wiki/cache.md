@@ -15,3 +15,7 @@ updatedAt: 2026-10-06
 ## The rules we set first
 
 A long cache lifetime for fingerprinted assets, a short one with stale-while-revalidate for HTML that changes, bypass for anything with a session cookie, and purge-by-tag or by URL wired into the deploy. On a migration, understanding the existing cache behaviour is step one, because a cache that is too aggressive hides bugs and one that is too timid hides the performance gain.
+
+## Where this is used
+
+This term belongs to the [performance and delivery](/services/performance-and-delivery/) and [Cloudflare migration](/services/cloudflare-migration/) work. The service pages carry the deliverables, the process and the questions clients ask.

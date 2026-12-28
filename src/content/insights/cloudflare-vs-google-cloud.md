@@ -58,6 +58,8 @@ The designed version of that second step is [Cloudflare OS Implementation by Xol
 - [Cloudflare vs Fastly and Akamai](/insights/research/cloudflare-vs-fastly-akamai/)
 - [Cloudflare vs Supabase and Firebase](/insights/research/cloudflare-vs-supabase-firebase/)
 
+If you want this done rather than only understood, the matching work is [Cloudflare migration](/services/cloudflare-migration/), [AI and automation](/services/ai-and-automation/) and [performance and delivery](/services/performance-and-delivery/).
+
 ## References
 
 <ol class="refs">

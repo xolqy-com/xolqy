@@ -62,6 +62,8 @@ If the conclusion is a designed Cloudflare system rather than a single product, 
 - [Cloudflare vs Fastly and Akamai](/insights/research/cloudflare-vs-fastly-akamai/)
 - [Cloudflare vs Supabase and Firebase](/insights/research/cloudflare-vs-supabase-firebase/)
 
+If you want this done rather than only understood, the matching work is [Cloudflare migration](/services/cloudflare-migration/), [security and Zero Trust](/services/security-and-zero-trust/) and [Websites and applications](/services/websites-and-applications/).
+
 ## References
 
 <ol class="refs">

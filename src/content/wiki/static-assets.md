@@ -19,3 +19,7 @@ At deploy time the files in your build output are uploaded alongside the Worker.
 ## Where it fits
 
 This is the replacement for Cloudflare Pages in new projects and the default shape of every site we build: everything that can be a file is a file, and the Worker handles forms, APIs and personalised pages.
+
+## Where this is used
+
+This term belongs to the [Websites and applications](/services/websites-and-applications/), [Cloudflare migration](/services/cloudflare-migration/) and [performance and delivery](/services/performance-and-delivery/) work. The service pages carry the deliverables, the process and the questions clients ask.

@@ -15,3 +15,7 @@ updatedAt: 2026-10-06
 ## Good to know
 
 Schedules live in `wrangler.jsonc` under `triggers.crons` and are applied on deploy. An empty list removes any schedule left behind by a previous Worker with the same name, which is a common surprise when a project replaces an older one.
+
+## Where this is used
+
+This term belongs to the [managed Cloudflare](/services/managed-cloudflare/) and [AI and automation](/services/ai-and-automation/) work. The service pages carry the deliverables, the process and the questions clients ask.

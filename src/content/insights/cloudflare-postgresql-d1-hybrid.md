@@ -321,6 +321,8 @@ The wider argument for treating the platform as one system is [Cloudflare as an 
 
 Validate live service limits, pricing, regional routing, cache-consistency requirements and the managed-PostgreSQL provider before you commit a production design. The pages below are what this article relied on.
 
+If you want this done rather than only understood, the matching work is [Websites and applications](/services/websites-and-applications/), [Cloudflare migration](/services/cloudflare-migration/), [AI and automation](/services/ai-and-automation/) and [security and Zero Trust](/services/security-and-zero-trust/).
+
 ## References
 
 <ol class="refs">

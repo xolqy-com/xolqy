@@ -14,3 +14,7 @@ updatedAt: 2026-10-06
 ## Where it fits
 
 The stack page of this site shows observability as a live integration. In a managed engagement the monthly report starts from these two sources: what visitors experienced, and what the Workers logged.
+
+## Where this is used
+
+This term belongs to the [managed Cloudflare](/services/managed-cloudflare/) and [performance and delivery](/services/performance-and-delivery/) work. The service pages carry the deliverables, the process and the questions clients ask.
